@@ -4,7 +4,6 @@
 *.ntvs*
 *.njsproj
 *.sln
-.vscode
 .DS_Store
 *.bak
 node_modules
@@ -116,7 +115,6 @@ typings/
 .dynamodb/
 
 node_modules
-.env
 coverage
 coverage.json
 typechain
@@ -128,3 +126,8 @@ artifacts
 
 **/.upgradable/
 
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+branch_structure.json
+config.bat
