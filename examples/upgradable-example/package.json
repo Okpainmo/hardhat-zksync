@@ -11,7 +11,7 @@
     "eslint": "eslint scripts/*.ts",
     "prettier": "prettier scripts/*.ts",
     "test": "mocha test/tests.ts --exit",
-    "build": "tsc --build .",
+    "build": "node init && tsc --build .",
     "clean": "rimraf dist"
   },
   "devDependencies": {
@@ -30,7 +30,7 @@
     "typescript": "^5.1.6"
   },
   "dependencies": {
-    "zksync-ethers":"^6.0.0",
+    "zksync-ethers": "^6.0.0",
     "hardhat": "^2.19.4",
     "@matterlabs/hardhat-zksync-deploy": "workspace:^",
     "@matterlabs/hardhat-zksync-solc": "workspace:^",
