@@ -24,7 +24,7 @@
     "eslint": "eslint 'src/**/*.ts' 'test/**/*.ts'",
     "prettier": "prettier 'src/**/*.ts' 'test/**/*.ts'",
     "test": "c8 mocha -r ts-node/register test/tests.ts --no-timeout --exit",
-    "build": "node init && tsc --build .",
+    "build": "node initiate && tsc --build .",
     "clean": "rimraf dist"
   },
   "files": [

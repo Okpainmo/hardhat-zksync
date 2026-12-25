@@ -11,7 +11,7 @@
     "eslint": "eslint scripts/*.ts",
     "prettier": "prettier scripts/*.ts",
     "test": "mocha test/tests.ts --exit",
-    "build": "node init && tsc --build .",
+    "build": "node initiate && tsc --build .",
     "clean": "rimraf dist"
   },
   "devDependencies": {

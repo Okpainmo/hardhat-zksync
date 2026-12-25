@@ -5,7 +5,7 @@
   "license": "MIT",
   "scripts": {
     "test": "mocha test/tests.ts --exit",
-    "build": "node init && tsc --build .",
+    "build": "node initiate && tsc --build .",
     "clean": "rimraf dist"
   },
   "devDependencies": {
