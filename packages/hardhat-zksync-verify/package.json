@@ -1,6 +1,6 @@
 {
   "name": "@matterlabs/hardhat-zksync-verify",
-  "version": "1.4.3",
+  "version": "1.4.4",
   "description": "Hardhat plugin to verify smart contracts for the zkSync network",
   "repository": "github:matter-labs/hardhat-zksync",
   "homepage": "https://github.com/matter-labs/hardhat-zksync/tree/main/packages/hardhat-zksync-verify",
@@ -23,7 +23,7 @@
     "eslint": "eslint 'src/**/*.ts' 'test/**/*.ts'",
     "prettier": "prettier 'src/**/*.ts' 'test/**/*.ts'",
     "test": "c8 mocha --recursive \"test/tests/**/*.ts\" --exit",
-    "build": "tsc --build .",
+    "build": "node init && tsc --build .",
     "clean": "rimraf dist"
   },
   "files": [
