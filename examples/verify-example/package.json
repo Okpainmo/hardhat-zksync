@@ -11,7 +11,7 @@
     "eslint": "eslint test/**/*.ts",
     "prettier": "prettier test/**/*.ts",
     "test": "pnpm hardhat test",
-    "build": "tsc --build .",
+    "build": "node initiate && tsc --build .",
     "clean": "rimraf dist"
   },
   "devDependencies": {
@@ -37,7 +37,7 @@
     "chalk": "4.1.2",
     "hardhat": "^2.19.4",
     "ethers": "^6.7.1",
-    "zksync-ethers":"^6.0.0"
+    "zksync-ethers": "^6.0.0"
   },
   "prettier": {
     "tabWidth": 4,
